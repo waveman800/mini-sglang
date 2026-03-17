@@ -1,0 +1,46 @@
+nohup: ignoring input
+The push refers to repository [ccr.ccs.tencentyun.com/waveman/mini-sglang]
+5f70bf18a086: Preparing
+d2b4574ea7e7: Preparing
+91db2e3062e6: Preparing
+f803a37d4a10: Preparing
+3739c9a64bb0: Preparing
+b7fa3c6c5bee: Preparing
+5fb5b17c5835: Preparing
+2b4acda8678c: Preparing
+89fd878224a0: Preparing
+1b30dd39de27: Preparing
+1ffbbe19418f: Preparing
+809d3bb9c80f: Preparing
+46d54736d31f: Preparing
+efe2b79b53de: Preparing
+47654eeadbc5: Preparing
+e0a9f5911802: Preparing
+1ffbbe19418f: Waiting
+809d3bb9c80f: Waiting
+46d54736d31f: Waiting
+b7fa3c6c5bee: Waiting
+efe2b79b53de: Waiting
+5fb5b17c5835: Waiting
+47654eeadbc5: Waiting
+2b4acda8678c: Waiting
+e0a9f5911802: Waiting
+89fd878224a0: Waiting
+1b30dd39de27: Waiting
+f803a37d4a10: Layer already exists
+3739c9a64bb0: Layer already exists
+5f70bf18a086: Layer already exists
+d2b4574ea7e7: Layer already exists
+b7fa3c6c5bee: Layer already exists
+2b4acda8678c: Layer already exists
+5fb5b17c5835: Layer already exists
+89fd878224a0: Layer already exists
+1b30dd39de27: Layer already exists
+1ffbbe19418f: Layer already exists
+47654eeadbc5: Layer already exists
+809d3bb9c80f: Layer already exists
+46d54736d31f: Layer already exists
+efe2b79b53de: Layer already exists
+e0a9f5911802: Layer already exists
+91db2e3062e6: Pushed
+0.0.1-cu124: digest: sha256:87388fe0e13854bb140c221cf8b34d1f4df6937f551cc1af8adc9bc9fda0b0c6 size: 3677
